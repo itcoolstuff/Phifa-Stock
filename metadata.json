@@ -1,0 +1,6 @@
+{
+  "name": "PHIFA Stock Management",
+  "description": "Centralized internal stock management, purchase orders, partial receptions, and reporting system for PHIFA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
